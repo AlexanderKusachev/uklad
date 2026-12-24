@@ -5,12 +5,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-    <meta name="apple-mobile-web-app-title" content="КПТ-Тренажер">
+    <meta name="apple-mobile-web-app-title" content="Уклад">
     <meta name="theme-color" content="#0d0d0f">
     <link rel="manifest" href="./manifest.json">
     <link rel="icon" type="image/png" sizes="192x192" href="./icon-192.png">
     <link rel="apple-touch-icon" href="./icon-512.png">
-    <title>Когнитивный Синтез</title>
+    <title>Уклад Ума</title>
     <style>
         :root {
             --bg: #0d0d0f;
@@ -55,7 +55,7 @@
         .card h3 { margin: 0 0 6px; font-size: 16px; color: var(--accent); }
         .card p { margin: 0 0 12px; font-size: 13px; color: var(--muted); line-height: 1.4; }
 
-        /* Таймер HEAL 20 сек */
+        /* Таймер Удержание блага 20 сек */
         .heal-circle {
             width: 150px; height: 150px; border-radius: 50%;
             border: 6px solid #2c2c2e; margin: 12px auto;
@@ -114,7 +114,7 @@
         .btn-green { background: var(--green); color: #000; }
         .btn-secondary { background: #2c2c2e; color: var(--text); }
 
-        /* Карточки интервального повторения */
+        /* Карточки укоренения (интервальное повторение) */
         .sr-card {
             background: #222227; border: 1px solid var(--accent); border-radius: 14px;
             padding: 14px; margin-bottom: 12px;
@@ -125,7 +125,7 @@
         .sr-answer.visible { display: block; }
         .sr-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
 
-        /* Чек-лист реального проекта */
+        /* Строки метрик и дела */
         .project-row {
             display: flex; align-items: center; justify-content: space-between;
             padding: 10px 0; border-bottom: 1px solid #2c2c2e; font-size: 14px;
@@ -155,28 +155,28 @@
 
     <div class="header">
         <div class="header-top">
-            <span class="header-title" id="headerTitle">Практика: HEAL + ABCDE</span>
-            <span class="stage-badge" id="stageBadge">Этап 1: Когнитивный</span>
+            <span class="header-title" id="headerTitle">Уклад: Удержание блага и Различение</span>
+            <span class="stage-badge" id="stageBadge">Ступень 1: Пробуждение</span>
         </div>
         <div class="progress-bar-bg">
             <div class="progress-bar-fill" id="stageProgressFill"></div>
         </div>
         <div class="progress-caption">
-            <span id="stageNameFull">Осознанное освоение алгоритмов</span>
-            <span id="stagePercentText">0% до след. этапа</span>
+            <span id="stageNameFull">Осознанное распознавание блуждания ума</span>
+            <span id="stagePercentText">0 / 25 баллов (0%)</span>
         </div>
     </div>
 
-    <!-- ВКЛАДКА 1: ЦЕЛЕНАПРАВЛЕННАЯ ПРАКТИКА (HEAL + ABCDE) -->
+    <!-- ВКЛАДКА 1: УКЛАД (УДЕРЖАНИЕ БЛАГА + РАЗЛИЧЕНИЕ) -->
     <div class="content active" id="tab-practice">
         
-        <!-- Навык 1: Позитивная нейропластичность (HEAL 20 сек) -->
+        <!-- 1. Удержание блага (20 сек) -->
         <div class="card">
-            <h3>1. Позитивная нейропластичность (Метод HEAL)</h3>
-            <p>Зафиксируйте конкретный факт успеха или опоры и удерживайте фокус внимания 20 секунд для записи в долговременную память.</p>
+            <h3>1. Удержание блага</h3>
+            <p>Зафиксируйте конкретный факт успеха или опоры и удерживайте фокус внимания 20 секунд, чтобы закрепить новый след в памяти.</p>
             
             <div class="marquee-input-wrap" id="wrap-healFact">
-                <div class="marquee-placeholder"><div class="marquee-track"><span>Конкретный факт успеха + ваш личный вклад в него...</span><span>Конкретный факт успеха + ваш личный вклад в него...</span></div></div>
+                <div class="marquee-placeholder"><div class="marquee-track"><span>Конкретный факт успеха и ваш личный вклад в него...</span><span>Конкретный факт успеха и ваш личный вклад в него...</span></div></div>
                 <input type="text" id="healFact" oninput="toggleMarquee('healFact')">
             </div>
 
@@ -188,82 +188,82 @@
             <button class="btn btn-green" id="healBtn" onclick="startHealTimer()">Удерживать внимание 20 сек</button>
         </div>
 
-        <!-- Навык 2 и 3: Когнитивная переоценка (ABCDE + Growth Mindset) -->
+        <!-- 2. Различение и Мышление роста (пока еще нет) -->
         <div class="card">
-            <h3>2. Когнитивная переоценка (ABCDE + Рост)</h3>
-            <p>Перехват когнитивного бага и перевод сбоя в инженерную итерацию («не получилось пока»).</p>
+            <h3>2. Различение и Мышление роста</h3>
+            <p>Перехват блуждания ума и перевод сбоя в рабочую задачу через формулу «пока еще нет».</p>
 
-            <label>A — Событие / Триггер сбоя</label>
+            <label>Событие и повод для сбоя</label>
             <div class="marquee-input-wrap" id="wrap-abcA">
                 <div class="marquee-placeholder"><div class="marquee-track"><span>Что произошло объективно, без эмоциональных оценок...</span><span>Что произошло объективно, без эмоциональных оценок...</span></div></div>
                 <input type="text" id="abcA" oninput="toggleMarquee('abcA')">
             </div>
 
-            <label>B — Автоматическая мысль и тип искажения</label>
+            <label>Блуждание ума</label>
             <select id="abcDistortion">
-                <option value="Катастрофизация">Катастрофизация (раздувание масштаба сбоя)</option>
-                <option value="Чтение мыслей">Чтение мыслей (додумывание за других)</option>
-                <option value="Фильтрация">Фильтрация (игнор успехов, фокус на ошибке)</option>
-                <option value="Черно-белое мышление">Черно-белое мышление (или идеал, или провал)</option>
-                <option value="Персонализация">Персонализация (принятие всего на свой счет)</option>
+                <option value="Раздувание">Раздувание</option>
+                <option value="Додумывание">Додумывание</option>
+                <option value="Затмение">Затмение</option>
+                <option value="Крайности">Крайности</option>
+                <option value="Все на свой счет">Все на свой счет</option>
             </select>
             <div class="marquee-input-wrap" id="wrap-abcB">
-                <div class="marquee-placeholder"><div class="marquee-track"><span>Дословная негативная мысль, которая мелькнула в голове...</span><span>Дословная негативная мысль, которая мелькнула в голове...</span></div></div>
+                <div class="marquee-placeholder"><div class="marquee-track"><span>Дословная автоматическая мысль, которая мелькнула в голове...</span><span>Дословная автоматическая мысль, которая мелькнула в голове...</span></div></div>
                 <input type="text" id="abcB" oninput="toggleMarquee('abcB')">
             </div>
 
-            <label>D — Оспаривание фактами + Мышление роста («Пока»)</label>
+            <label>Различение фактами и Мышление роста (пока еще нет)</label>
             <div class="marquee-input-wrap" id="wrap-abcD">
-                <div class="marquee-placeholder"><div class="marquee-track"><span>Какие факты опровергают мысль? Какой алгоритм исправить?</span><span>Какие факты опровергают мысль? Какой алгоритм исправить?</span></div></div>
+                <div class="marquee-placeholder"><div class="marquee-track"><span>Какие факты опровергают блуждание ума? Что исправить в действиях?</span><span>Какие факты опровергают блуждание ума? Что исправить в действиях?</span></div></div>
                 <input type="text" id="abcD" oninput="toggleMarquee('abcD')">
             </div>
 
-            <button class="btn btn-primary" onclick="saveAbcdeEntry()">Записать в базу и очередь повторения</button>
+            <button class="btn btn-primary" onclick="saveAbcdeEntry()">Записать в Уклад и отправить в Укоренение</button>
         </div>
     </div>
 
-    <!-- ВКЛАДКА 2: АКТИВНОЕ ВОСПРОИЗВЕДЕНИЕ И ИНТЕРВАЛЬНОЕ ПОВТОРЕНИЕ -->
+    <!-- ВКЛАДКА 2: ПРИПОМИНАНИЕ И УКОРЕНЕНИЕ -->
     <div class="content" id="tab-recall">
         <div class="card">
-            <h3>Активное воспроизведение (Spaced Repetition)</h3>
-            <p>Алгоритм поднимает ваши реальные кейсы через 1, 3, 7 и 14 дней. Вспомните контр-аргумент по памяти, прежде чем открыть ответ.</p>
+            <h3>Припоминание и Укоренение</h3>
+            <p>Система возвращает ваши записи через 1, 3, 7, 14 и 30 дней. Вспомните верный ответ по памяти, прежде чем открыть сверку.</p>
             <div id="srQueueContainer"></div>
         </div>
 
         <div class="card">
-            <h3>Блиц-тест: Активное припоминание теории</h3>
-            <p>Закройте глаза и мысленно назовите 5 главных когнитивных искажений и 4 шага метода HEAL, затем проверьте себя.</p>
+            <h3>Проверка памяти без подсказок</h3>
+            <p>Закройте глаза и мысленно перечислите все 5 видов блуждания ума и 4 ступени роста, затем сверьтесь со списком.</p>
             <div id="theoryAnswer" class="sr-answer">
-                <strong>5 искажений:</strong> Катастрофизация, Чтение мыслей, Фильтрация, Черно-белое мышление, Персонализация.<br><br>
-                <strong>Формула ABCDE:</strong> Событие → Мысль → Эмоция → Оспаривание фактами → Новая энергия.
+                <strong>5 видов блуждания ума:</strong> Раздувание, Додумывание, Затмение, Крайности, Все на свой счет.<br><br>
+                <strong>4 ступени роста:</strong> Пробуждение → Связывание → Стойкость → Ясное владение.
             </div>
-            <button class="btn btn-secondary" onclick="toggleTheory()">Показать / Скрыть шпаргалку</button>
+            <button class="btn btn-secondary" onclick="toggleTheory()">Показать или скрыть сверку</button>
         </div>
     </div>
 
-    <!-- ВКЛАДКА 3: РЕАЛЬНЫЙ ПРОЕКТ И МЕТРИКИ НЕЙРОПЛАСТИЧНОСТИ -->
+    <!-- ВКЛАДКА 3: ПРОВЕРКА БОЕМ И УКЛАД -->
     <div class="content" id="tab-mastery">
         <div class="card">
-            <h3>Реальный проект: Боевая обкатка</h3>
-            <p>Фиксируйте применение навыков в реальных рабочих задачах и диалогах (дает максимальный вес в прогрессе этапа).</p>
+            <h3>Проверка боем</h3>
+            <p>Фиксируйте применение навыков в реальных рабочих задачах и диалогах — это дает наибольший прирост к новой ступени.</p>
             <div class="marquee-input-wrap" id="wrap-projectInput">
-                <div class="marquee-placeholder"><div class="marquee-track"><span>Рабочий сбой, переведенный в итерацию, или конструктивный фидбэк...</span><span>Рабочий сбой, переведенный в итерацию, или конструктивный фидбэк...</span></div></div>
+                <div class="marquee-placeholder"><div class="marquee-track"><span>Рабочий сбой, переведенный в задачу, или точная поддержка другого человека...</span><span>Рабочий сбой, переведенный в задачу, или точная поддержка другого человека...</span></div></div>
                 <input type="text" id="projectInput" oninput="toggleMarquee('projectInput')">
             </div>
-            <button class="btn btn-primary" onclick="saveProjectStep()">Зафиксировать боевой кейс (+3 балла)</button>
+            <button class="btn btn-primary" onclick="saveProjectStep()">Записать проверку боем (+3 балла)</button>
         </div>
 
         <div class="card">
-            <h3>Метрики нейропластичности</h3>
-            <div class="project-row"><span>Текущий этап (Фиттс–Познер):</span><strong id="statStageLabel" style="color:var(--accent)">Этап 1</strong></div>
-            <div class="project-row"><span>20-сек фиксаций HEAL:</span><strong id="statHealCount" style="color:var(--green)">0</strong></div>
-            <div class="project-row"><span>Переоценок ABCDE:</span><strong id="statAbcdeCount">0</strong></div>
-            <div class="project-row"><span>Активных воспроизведений (Recall):</span><strong id="statRecallCount">0</strong></div>
-            <div class="project-row"><span>Боевых кейсов в реальном проекте:</span><strong id="statProjectCount" style="color:var(--accent)">0</strong></div>
+            <h3>Показатели Уклада</h3>
+            <div class="project-row"><span>Текущая ступень:</span><strong id="statStageLabel" style="color:var(--accent)">Пробуждение</strong></div>
+            <div class="project-row"><span>Удержание блага:</span><strong id="statHealCount" style="color:var(--green)">0</strong></div>
+            <div class="project-row"><span>Различение:</span><strong id="statAbcdeCount">0</strong></div>
+            <div class="project-row"><span>Припоминание:</span><strong id="statRecallCount">0</strong></div>
+            <div class="project-row"><span>Проверка боем:</span><strong id="statProjectCount" style="color:var(--accent)">0</strong></div>
         </div>
 
         <div class="card">
-            <h3>Лог боевых кейсов</h3>
+            <h3>Записи проверок боем</h3>
             <div id="projectLogList" style="font-size:13px; color:var(--muted);">Пока нет записей</div>
         </div>
 
@@ -273,49 +273,52 @@
     <!-- НИЖНЕЕ МЕНЮ -->
     <div class="tab-bar">
         <div class="tab active" onclick="switchTab('practice', this)">
-            <span class="tab-icon">🧠</span>Практика
+            <span class="tab-icon">🧭</span>Уклад
         </div>
         <div class="tab" onclick="switchTab('recall', this)">
-            <span class="tab-icon">🔁</span>Повторение
+            <span class="tab-icon">🔁</span>Укоренение
             <span class="due-dot" id="dueBadge">0</span>
         </div>
         <div class="tab" onclick="switchTab('mastery', this)">
-            <span class="tab-icon">📈</span>Проект и Этап
+            <span class="tab-icon">⚔️</span>Проверка боем
         </div>
     </div>
 
 <script>
-    const DB_KEY = 'cbt_mastery_pwa_db';
+    const DB_KEY = 'uklad_uma_pwa_db';
     const INTERVALS_DAYS = [1, 3, 7, 14, 30];
     let audioCtx = null;
 
-    // Этапы освоения навыка (модель Фиттса-Познера + компетентность)
     const STAGES = [
         {
             num: 1,
-            short: "Этап 1: Когнитивный",
-            full: "Этап 1: Когнитивный (Осознанное распознавание багов)",
+            name: "Пробуждение",
+            short: "Ступень 1: Пробуждение",
+            full: "Осознанное распознавание блуждания ума",
             minPoints: 0,
             nextPoints: 25
         },
         {
             num: 2,
-            short: "Этап 2: Ассоциативный",
-            full: "Этап 2: Ассоциативный (Связывание триггера и переоценки)",
+            name: "Связывание",
+            short: "Ступень 2: Связывание",
+            full: "Устойчивая связка повода и различения",
             minPoints: 25,
             nextPoints: 70
         },
         {
             num: 3,
-            short: "Этап 3: Автономный",
-            full: "Этап 3: Автономный (Устойчивая нейронная автоматизация)",
+            name: "Стойкость",
+            short: "Ступень 3: Стойкость",
+            full: "Ровная работа уклада без сверхусилий",
             minPoints: 70,
             nextPoints: 150
         },
         {
             num: 4,
-            short: "Этап 4: Мастерство",
-            full: "Этап 4: Мастерство (Интеграция в сложных проектах)",
+            name: "Ясное владение",
+            short: "Ступень 4: Ясное владение",
+            full: "Свободное применение в сложных делах",
             minPoints: 150,
             nextPoints: 300
         }
@@ -347,8 +350,8 @@
         return raw ? JSON.parse(raw) : {
             healCount: 0,
             recallCount: 0,
-            cards: [], // { id, date, trigger, distortion, belief, dispute, stepIdx, nextReviewTs }
-            projects: [] // { date, text }
+            cards: [],
+            projects: []
         };
     }
 
@@ -367,13 +370,13 @@
         }
     }
 
-    // --- 1. ТАЙМЕР HEAL (20 СЕКУНД) ---
+    // --- 1. УДЕРЖАНИЕ БЛАГА (20 СЕКУНД) ---
     let healInterval = null;
     function startHealTimer() {
         if (healInterval) return;
         const fact = document.getElementById('healFact').value.trim();
         if (!fact) {
-            alert("Сначала впишите конкретный факт успеха в поле выше, чтобы удерживать на нем фокус.");
+            alert("Сначала впишите конкретный факт успеха в поле выше, чтобы удерживать на нем внимание.");
             return;
         }
         playBowl();
@@ -397,14 +400,13 @@
 
                 const db = getDB();
                 db.healCount += 1;
-                // Добавляем факт в карточки интервального повторения
                 db.cards.unshift({
                     id: Date.now(),
-                    type: 'HEAL',
+                    type: 'Удержание блага',
                     date: new Date().toLocaleDateString('ru-RU'),
-                    trigger: "Факт позитивной опоры (HEAL)",
-                    distortion: "Позитивная нейропластичность",
-                    belief: "Вспомните факт успеха и ваш вклад в него",
+                    trigger: "Факт опоры и успеха",
+                    distortion: "Удержание блага",
+                    belief: "Вспомните факт успеха и ваш личный вклад в него",
                     dispute: fact,
                     stepIdx: 0,
                     nextReviewTs: Date.now() + INTERVALS_DAYS[0] * 86400000
@@ -413,12 +415,12 @@
 
                 document.getElementById('healFact').value = "";
                 toggleMarquee('healFact');
-                alert("Синаптическая запись закреплена (+1 балл) и добавлена в интервальное повторение.");
+                alert("Удержание блага завершено (+1 балл). Запись добавлена в Укоренение.");
             }
         }, 1000);
     }
 
-    // --- 2. ЗАПИСЬ ABCDE ---
+    // --- 2. РАЗЛИЧЕНИЕ И МЫШЛЕНИЕ РОСТА ---
     function saveAbcdeEntry() {
         const a = document.getElementById('abcA').value.trim();
         const b = document.getElementById('abcB').value.trim();
@@ -426,18 +428,18 @@
         const dist = document.getElementById('abcDistortion').value;
 
         if (!a || !d) {
-            alert("Заполните минимум событие (A) и оспаривание фактами (D).");
+            alert("Заполните минимум событие и различение фактами.");
             return;
         }
 
         const db = getDB();
         db.cards.unshift({
             id: Date.now(),
-            type: 'ABCDE',
+            type: 'Различение',
             date: new Date().toLocaleDateString('ru-RU'),
             trigger: a,
             distortion: dist,
-            belief: b || "Автоматическая негативная оценка",
+            belief: b || "Автоматическая оценка",
             dispute: d,
             stepIdx: 0,
             nextReviewTs: Date.now() + INTERVALS_DAYS[0] * 86400000
@@ -449,10 +451,10 @@
             document.getElementById(id).value = "";
             toggleMarquee(id);
         });
-        alert("Кейс разобран (+2 балла) и поставлен в график интервального повторения (через 1, 3, 7, 14 дней).");
+        alert("Различение записано (+2 балла) и поставлено в график Укоренения.");
     }
 
-    // --- 3. ИНТЕРВАЛЬНОЕ ПОВТОРЕНИЕ (ACTIVE RECALL) ---
+    // --- 3. ПРИПОМИНАНИЕ И УКОРЕНЕНИЕ ---
     function revealCardAnswer(id) {
         const el = document.getElementById('ans-' + id);
         if (el) el.classList.add('visible');
@@ -468,7 +470,7 @@
             card.stepIdx = Math.min(card.stepIdx + 1, INTERVALS_DAYS.length - 1);
             db.recallCount += 1;
         } else {
-            card.stepIdx = 0; // Сброс интервала на 1 день, если не удалось вспомнить
+            card.stepIdx = 0;
         }
         card.nextReviewTs = Date.now() + INTERVALS_DAYS[card.stepIdx] * 86400000;
         saveDB(db);
@@ -479,11 +481,11 @@
         document.getElementById('theoryAnswer').classList.toggle('visible');
     }
 
-    // --- 4. РЕАЛЬНЫЙ ПРОЕКТ ---
+    // --- 4. ПРОВЕРКА БОЕМ ---
     function saveProjectStep() {
         const txt = document.getElementById('projectInput').value.trim();
         if (!txt) {
-            alert("Опишите конкретный кейс применения навыка в реальном проекте.");
+            alert("Опишите конкретный случай применения навыка в деле.");
             return;
         }
         const db = getDB();
@@ -495,14 +497,12 @@
         playBowl();
         document.getElementById('projectInput').value = "";
         toggleMarquee('projectInput');
-        alert("Боевой кейс зафиксирован (+3 балла к прогрессу этапа).");
+        alert("Проверка боем записана (+3 балла к новой ступени).");
     }
 
-    // --- РАСЧЕТ ЭТАПА НЕЙРОПЛАСТИЧНОСТИ ---
+    // --- РАСЧЕТ СТУПЕНИ УКЛАДА ---
     function calculateMastery(db) {
-        const abcdeCount = db.cards.filter(c => c.type === 'ABCDE').length;
-        // Взвешенная формула нейропластичности:
-        // HEAL = 1 балл, ABCDE = 2 балла, Активное воспроизведение = 2 балла, Боевой проект = 3 балла
+        const abcdeCount = db.cards.filter(c => c.type === 'Различение').length;
         const points = (db.healCount * 1) + (abcdeCount * 2) + (db.recallCount * 2) + (db.projects.length * 3);
 
         let currentStage = STAGES[0];
@@ -520,13 +520,11 @@
         const db = getDB();
         const { points, currentStage, progressInStage, abcdeCount } = calculateMastery(db);
 
-        // Обновление шапки и прогресса этапа
         document.getElementById('stageBadge').innerText = currentStage.short;
         document.getElementById('stageNameFull').innerText = currentStage.full;
         document.getElementById('stageProgressFill').style.width = progressInStage + '%';
         document.getElementById('stagePercentText').innerText = `${points} / ${currentStage.nextPoints} баллов (${progressInStage}%)`;
 
-        // Очередь интервального повторения (карточки, у которых наступило время, или все если очередь пуста для тренировки)
         const now = Date.now();
         const dueCards = db.cards.filter(c => c.nextReviewTs <= now);
         const badge = document.getElementById('dueBadge');
@@ -539,22 +537,22 @@
 
         const srContainer = document.getElementById('srQueueContainer');
         if (db.cards.length === 0) {
-            srContainer.innerHTML = `<p style="color:var(--muted); font-size:13px;">Очередь пуста. Добавьте первую запись во вкладке «Практика».</p>`;
+            srContainer.innerHTML = `<p style="color:var(--muted); font-size:13px;">Очередь Укоренения пуста. Добавьте первую запись во вкладке «Уклад».</p>`;
         } else {
             const listToShow = dueCards.length > 0 ? dueCards : db.cards.slice(0, 3);
-            const modeLabel = dueCards.length > 0 ? "К повторению сегодня:" : "Все карточки повторены (доступны для внеочередного тренинга):";
+            const modeLabel = dueCards.length > 0 ? "К припоминанию сегодня:" : "Все записи повторены (доступны для внеочередной проверки):";
             srContainer.innerHTML = `<div style="font-size:12px; color:var(--green); margin-bottom:10px; font-weight:600;">${modeLabel}</div>` +
                 listToShow.map(c => `
                     <div class="sr-card">
                         <div class="sr-meta">
                             <span>${c.type} • ${c.distortion}</span>
-                            <span>Интервал: ${INTERVALS_DAYS[c.stepIdx]} дн.</span>
+                            <span>Шаг: ${INTERVALS_DAYS[c.stepIdx]} дн.</span>
                         </div>
-                        <div class="sr-prompt"><strong>Триггер (${c.date}):</strong> ${c.trigger}<br><span style="color:var(--muted); font-size:12px;">Вспомните по памяти ваш контр-аргумент / факт...</span></div>
+                        <div class="sr-prompt"><strong>Повод (${c.date}):</strong> ${c.trigger}<br><span style="color:var(--muted); font-size:12px;">Восстановите по памяти ваш ответ...</span></div>
                         <div class="sr-answer" id="ans-${c.id}">
-                            <strong>Эталонный ответ:</strong> ${c.dispute}
+                            <strong>Верный ответ:</strong> ${c.dispute}
                         </div>
-                        <button class="btn btn-secondary" style="padding:10px; font-size:13px; margin-bottom:8px;" onclick="revealCardAnswer(${c.id})">Показать ответ для сверки</button>
+                        <button class="btn btn-secondary" style="padding:10px; font-size:13px; margin-bottom:8px;" onclick="revealCardAnswer(${c.id})">Открыть ответ для сверки</button>
                         <div class="sr-actions">
                             <button class="btn btn-secondary" style="padding:10px; font-size:12px; color:var(--red);" onclick="gradeCard(${c.id}, false)">Забыл (сброс на 1 дн)</button>
                             <button class="btn btn-green" style="padding:10px; font-size:12px;" onclick="gradeCard(${c.id}, true)">Вспомнил точно (+2)</button>
@@ -563,8 +561,7 @@
                 `).join('');
         }
 
-        // Метрики вкладки "Проект и Этап"
-        document.getElementById('statStageLabel').innerText = currentStage.short;
+        document.getElementById('statStageLabel').innerText = currentStage.name;
         document.getElementById('statHealCount').innerText = db.healCount;
         document.getElementById('statAbcdeCount').innerText = abcdeCount;
         document.getElementById('statRecallCount').innerText = db.recallCount;
@@ -584,7 +581,7 @@
     }
 
     function resetAll() {
-        if (confirm("Сбросить весь прогресс, карточки повторения и историю проектов?")) {
+        if (confirm("Сбросить весь прогресс Уклада, записи Укоренения и Проверки боем?")) {
             localStorage.removeItem(DB_KEY);
             renderAll();
         }
@@ -597,9 +594,9 @@
         el.classList.add('active');
 
         const titles = {
-            'practice': 'Практика: HEAL + ABCDE',
-            'recall': 'Активное воспроизведение',
-            'mastery': 'Проект и Нейропластичность'
+            'practice': 'Уклад: Удержание блага и Различение',
+            'recall': 'Припоминание и Укоренение',
+            'mastery': 'Проверка боем и Уклад'
         };
         document.getElementById('headerTitle').innerText = titles[tabName];
         renderAll();

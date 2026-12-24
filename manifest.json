@@ -1,6 +1,6 @@
 {
-  "name": "Когнитивный Синтез",
-  "short_name": "КПТ-Тренажер",
+  "name": "Уклад Ума",
+  "short_name": "Уклад",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

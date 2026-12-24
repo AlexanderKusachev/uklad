@@ -1,4 +1,4 @@
-const CACHE_NAME = 'cbt-mastery-v1';
+const CACHE_NAME = 'uklad-uma-v1';
 const URLS_TO_CACHE = [
   './',
   './index.html',
